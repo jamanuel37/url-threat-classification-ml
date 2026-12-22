@@ -29,10 +29,6 @@ Evaluated on the 20% held-out test set (130,239 URLs). Precision, recall, and F1
 
 Random Forest per-class F1: benign 0.95, defacement 0.94, malware 0.93, phishing 0.72. Phishing is the hardest class to detect.
 
-## Notes on evaluation
-
-- The course paper describes this as a binary task (benign vs. not benign). The code in this repository classifies all four types, and the results above are for the four-class model.
-- The mutual-information ranking used a separate 60/40 split, so the test set was not used for feature selection.
 
 ## Known limitations
 
